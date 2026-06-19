@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>资料索引 · 华体会整理</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #faf8f5;
+      color: #2c2b28;
+      font-family: 'Segoe UI', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+      line-height: 1.7;
+      padding: 2.4rem 1.2rem;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .post-header {
+      margin-bottom: 2.8rem;
+      border-bottom: 1px solid #e6dfd7;
+      padding-bottom: 1.6rem;
+    }
+
+    .post-header h1 {
+      font-size: 2.1rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: #1f1e1b;
+      margin-bottom: 0.35rem;
+    }
+
+    .post-meta {
+      font-size: 0.9rem;
+      color: #8d857c;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .post-meta span {
+      background: #efeae4;
+      padding: 0.1rem 0.7rem;
+      border-radius: 14px;
+    }
+
+    .lead {
+      font-size: 1.12rem;
+      background: #f3efe9;
+      padding: 1.2rem 1.6rem;
+      border-left: 4px solid #b7a99a;
+      margin-bottom: 2.2rem;
+      border-radius: 0 8px 8px 0;
+      color: #3b3832;
+    }
+
+    .content p {
+      margin-bottom: 1.35rem;
+      text-align: justify;
+    }
+
+    .content a {
+      color: #7a6b5a;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: #d8cdc0;
+      transition: color 0.2s;
+    }
+
+    .content a:hover {
+      color: #3d352b;
+      text-decoration-color: #7a6b5a;
+    }
+
+    .pull-quote {
+      background: #f0ebe4;
+      padding: 1.2rem 1.8rem;
+      margin: 2rem 0;
+      border-radius: 16px;
+      font-style: normal;
+      position: relative;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.02);
+    }
+
+    .pull-quote::before {
+      content: "💡";
+      display: block;
+      font-size: 1.4rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .pull-quote p {
+      margin-bottom: 0.3rem;
+      font-size: 1.05rem;
+    }
+
+    .pull-quote .attribution {
+      font-size: 0.85rem;
+      color: #8d857c;
+      margin-top: 0.4rem;
+    }
+
+    .note-box {
+      background: #f5f0ea;
+      border: 1px solid #ddd5cb;
+      border-radius: 12px;
+      padding: 1.2rem 1.6rem;
+      margin: 2rem 0;
+      display: flex;
+      gap: 0.8rem;
+      align-items: flex-start;
+    }
+
+    .note-box .icon {
+      font-size: 1.5rem;
+      line-height: 1;
+    }
+
+    .note-box .text {
+      flex: 1;
+    }
+
+    .note-box .text strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: #2f2a24;
+    }
+
+    .faq-mini {
+      margin: 2.6rem 0 1.8rem;
+    }
+
+    .faq-mini h2 {
+      font-size: 1.3rem;
+      font-weight: 500;
+      border-left: 3px solid #b7a99a;
+      padding-left: 0.8rem;
+      margin-bottom: 1.2rem;
+      color: #2c2822;
+    }
+
+    .faq-item {
+      background: #f3efea;
+      border-radius: 10px;
+      padding: 0.8rem 1.2rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .faq-item .q {
+      font-weight: 500;
+      color: #2d2a25;
+      margin-bottom: 0.2rem;
+    }
+
+    .faq-item .a {
+      color: #5b554b;
+      font-size: 0.95rem;
+    }
+
+    .visit-sentence {
+      margin: 2.8rem 0 1rem;
+      padding: 1.2rem 0;
+      border-top: 1px solid #e2d9cf;
+      font-size: 1.02rem;
+      color: #3b3831;
+    }
+
+    .visit-sentence a {
+      font-weight: 500;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 1.6rem 0.9rem;
+      }
+      .post-header h1 {
+        font-size: 1.7rem;
+      }
+      .lead {
+        padding: 1rem 1.2rem;
+        font-size: 1rem;
+      }
+      .pull-quote, .note-box {
+        padding: 1rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<article>
+  <div class="post-header">
+    <h1>从一份文档开始的索引习惯</h1>
+    <div class="post-meta">
+      <span>资料整理</span>
+      <span>信息索引</span>
+      <span>2025 · 春</span>
+    </div>
+  </div>
+
+  <div class="lead">
+    有时候，最好的捷径不是记住所有路径，而是知道去哪里翻找。这篇短文记录了我围绕「华体会」做信息归档时的一些思路，算不上教程，更像是整理札记。
+  </div>
+
+  <div class="content">
+    <p>前阵子帮朋友梳理一批线上资源，发现很多链接散落在聊天记录、浏览器收藏夹和备忘录里，真要用的时候反而找不到。于是决定按主题做几个轻量的索引页，把同类资料归到一起。其中有一个板块涉及体育与休闲类信息，朋友特别提到希望把 <a href="https://portal-china-hth.com">华体会</a> 相关的内容单列出来，因为那一块经常被问起。</p>
+
+    <p>我习惯先用一个 Markdown 文件打草稿，写完再转成静态页面。索引页的核心不是设计，而是「好找」——标题要直白，层级要清晰，关键链接要放在一眼能看到的位置。比如这次，我把「华体会」这个词当作标签来用，所有涉及该品牌的简介、说明、常见问题都汇总在一处，方便后续更新。</p>
+
+    <div class="pull-quote">
+      <p>整理这件事，做七分留三分。留三分给将来的自己补充，比一次塞满更可持续。</p>
+      <div class="attribution">—— 摘自整理笔记，2025</div>
+    </div>
+
+    <p>实际操作下来有几个小体会：第一，不要追求所有资料一次到位，先搭好骨架，内容慢慢填；第二，每个索引页都要有一个「硬锚点」——就是用户打开页面后最可能找的那个词或链接。这次我的硬锚点就是「华体会」，所有围绕它的解释、引用、入口都围绕这个词展开。</p>
+
+    <div class="note-box">
+      <div class="icon">📌</div>
+      <div class="text">
+        <strong>索引小技巧</strong>
+        把常用词或品牌名本身作为链接文本，而不是用“点击这里”“进入官网”之类的占位符。这样页面即使被截图、打印或离线阅读，关键入口依然是可识别的。
+      </div>
+    </div>
+
+    <p>另外也做了一组简单的 FAQ 摘要，把朋友们问得最多的几个问题事先列出来。这些问题不一定有标准答案，但至少表明「我留意过这个方向」，后续有人追问时可以直接索引到更详细的说明。</p>
+
+    <div class="faq-mini">
+      <h2>FAQ · 片段</h2>
+      <div class="faq-item">
+        <div class="q">Q：为什么单独整理华体会相关的内容？</div>
+        <div class="a">A：因为被问频率高，且涉及多个子话题，单独成页便于维护。</div>
+      </div>
+      <div class="faq-item">
+        <div class="q">Q：这个页面会一直更新吗？</div>
+        <div class="a">A：会按季度做一次内容复审，索引链接会定期检查有效性。</div>
+      </div>
+      <div class="faq-item">
+        <div class="q">Q：有没有更简洁的入口？</div>
+        <div class="a">A：直接使用「华体会」这个词作为检索锚点，在页面内即可定位核心信息。</div>
+      </div>
+    </div>
+
+    <p>最后，索引页的好处是它永远可以「未完成」。写完初稿后我把它放在本地，隔一周再看，又调整了两处分类和措辞。如果你也在做类似的整理工作，不妨试试这种轻文档的方式：从一条链接、一个关键词开始，慢慢长出属于自己的资料树。</p>
+  </div>
+
+  <div class="visit-sentence">
+    如果你也想了解这个索引的起点，可以直接搜一下 <a href="https://portal-china-hth.com">华体会</a> —— 我用它作为整理的主标签，大部分相关资料的展开都从这里出发。
+  </div>
+
+</article>
+
+</body>
+</html>
